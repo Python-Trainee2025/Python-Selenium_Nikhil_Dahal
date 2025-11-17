@@ -31,7 +31,7 @@ def test_sauce_demo(username, password):
     driver.find_element(By.ID, "add-to-cart-sauce-labs-bolt-t-shirt").click()
     time.sleep(1)
 
-    # View cart
+    # Viewing cart
     driver.find_element(By.CLASS_NAME, "shopping_cart_link").click()
     time.sleep(2)
 
